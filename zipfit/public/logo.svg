@@ -1,0 +1,43 @@
+<svg width="180" height="36" viewBox="0 0 180 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="36" fill="transparent"/>
+  <g font-family="Inter, Arial, sans-serif" font-weight="700" font-size="24" fill="#A4FFB0">
+    <text x="8" y="26">zipfit</text>
+  </g>
+  <!-- zipper line from z to t -->
+  <path d="M 28 14 L 160 14" stroke="#A4FFB0" stroke-width="2"/>
+  <!-- zipper teeth -->
+  <g stroke="#1A1A1A" stroke-width="1">
+    <line x1="32" y1="12" x2="32" y2="16"/>
+    <line x1="36" y1="12" x2="36" y2="16"/>
+    <line x1="40" y1="12" x2="40" y2="16"/>
+    <line x1="44" y1="12" x2="44" y2="16"/>
+    <line x1="48" y1="12" x2="48" y2="16"/>
+    <line x1="52" y1="12" x2="52" y2="16"/>
+    <line x1="56" y1="12" x2="56" y2="16"/>
+    <line x1="60" y1="12" x2="60" y2="16"/>
+    <line x1="64" y1="12" x2="64" y2="16"/>
+    <line x1="68" y1="12" x2="68" y2="16"/>
+    <line x1="72" y1="12" x2="72" y2="16"/>
+    <line x1="76" y1="12" x2="76" y2="16"/>
+    <line x1="80" y1="12" x2="80" y2="16"/>
+    <line x1="84" y1="12" x2="84" y2="16"/>
+    <line x1="88" y1="12" x2="88" y2="16"/>
+    <line x1="92" y1="12" x2="92" y2="16"/>
+    <line x1="96" y1="12" x2="96" y2="16"/>
+    <line x1="100" y1="12" x2="100" y2="16"/>
+    <line x1="104" y1="12" x2="104" y2="16"/>
+    <line x1="108" y1="12" x2="108" y2="16"/>
+    <line x1="112" y1="12" x2="112" y2="16"/>
+    <line x1="116" y1="12" x2="116" y2="16"/>
+    <line x1="120" y1="12" x2="120" y2="16"/>
+    <line x1="124" y1="12" x2="124" y2="16"/>
+    <line x1="128" y1="12" x2="128" y2="16"/>
+    <line x1="132" y1="12" x2="132" y2="16"/>
+    <line x1="136" y1="12" x2="136" y2="16"/>
+    <line x1="140" y1="12" x2="140" y2="16"/>
+    <line x1="144" y1="12" x2="144" y2="16"/>
+    <line x1="148" y1="12" x2="148" y2="16"/>
+    <line x1="152" y1="12" x2="152" y2="16"/>
+    <line x1="156" y1="12" x2="156" y2="16"/>
+  </g>
+</svg>
