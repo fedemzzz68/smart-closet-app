@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+.firebase
+.firebaserc.local
+functions/node_modules
+coverage
+.DS_Store
